@@ -1,0 +1,6 @@
+C:/DEV/PrimeChecker/build/CMakeFiles/prime_checker.dir
+C:/DEV/PrimeChecker/build/CMakeFiles/prime_checker_app.dir
+C:/DEV/PrimeChecker/build/CMakeFiles/prime_checker_test.dir
+C:/DEV/PrimeChecker/build/CMakeFiles/test.dir
+C:/DEV/PrimeChecker/build/CMakeFiles/edit_cache.dir
+C:/DEV/PrimeChecker/build/CMakeFiles/rebuild_cache.dir

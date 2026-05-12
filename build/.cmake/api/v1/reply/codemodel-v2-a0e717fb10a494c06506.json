@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "PrimeChecker",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "prime_checker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-prime_checker-Debug-b1e78db08bcd87579d6a.json",
+					"name" : "prime_checker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "prime_checker_app::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-prime_checker_app-Debug-8df53d741e7b8c43036b.json",
+					"name" : "prime_checker_app",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "prime_checker_test::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-prime_checker_test-Debug-24a16abba7b0c6c6a64a.json",
+					"name" : "prime_checker_test",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/DEV/PrimeChecker/build",
+		"source" : "C:/DEV/PrimeChecker"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	}
+}
